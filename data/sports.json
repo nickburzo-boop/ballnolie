@@ -1,4 +1,68 @@
 {
-  "updatedAt": "2026-11-28T19:48:51.023Z",
-  "games": []
+  "updatedAt": "2026-11-29T01:07:30.996Z",
+  "games": [
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-11-28T00:00:00.000Z",
+      "homeTeam": "New York Knicks",
+      "awayTeam": "Miami Heat",
+      "homeScore": 105,
+      "awayScore": 108
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-11-28T00:30:00.000Z",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "Milwaukee Bucks",
+      "homeScore": 113,
+      "awayScore": 98
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-11-28T00:30:00.000Z",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "Philadelphia 76ers",
+      "homeScore": 87,
+      "awayScore": 111
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-11-28T00:30:00.000Z",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Brooklyn Nets",
+      "homeScore": 124,
+      "awayScore": 100
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-11-28T01:00:00.000Z",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Atlanta Hawks",
+      "homeScore": 86,
+      "awayScore": 87
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-11-28T01:30:00.000Z",
+      "homeTeam": "Minnesota Timberwolves",
+      "awayTeam": "Memphis Grizzlies",
+      "homeScore": 109,
+      "awayScore": 114
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-11-28T02:00:00.000Z",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Dallas Mavericks",
+      "homeScore": 109,
+      "awayScore": 113
+    }
+  ]
 }
