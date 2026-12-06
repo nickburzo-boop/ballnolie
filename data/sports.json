@@ -1,32 +1,86 @@
 {
-  "updatedAt": "2026-12-05T23:25:03.916Z",
+  "updatedAt": "2026-12-06T04:12:50.308Z",
   "games": [
     {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-04T00:30:00.000Z",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "Washington Wizards",
-      "homeScore": 125,
-      "awayScore": 121
+      "league": "UFC Fight Night: Adesanya vs Magomedov",
+      "status": "Not Started",
+      "startTime": "2026-12-05T07:00:00+00:00",
+      "homeTeam": "JunYong Park",
+      "awayTeam": "Marco Tulio",
+      "homeScore": "L",
+      "awayScore": "L"
+    },
+    {
+      "league": "UFC Fight Night: Adesanya vs Magomedov",
+      "status": "Not Started",
+      "startTime": "2026-12-05T10:00:00+00:00",
+      "homeTeam": "Yaroslav Amosov",
+      "awayTeam": "Ian Machado Garry",
+      "homeScore": "L",
+      "awayScore": "L"
+    },
+    {
+      "league": "UFC Fight Night: Adesanya vs Magomedov",
+      "status": "Not Started",
+      "startTime": "2026-12-05T10:00:00+00:00",
+      "homeTeam": "Mario Pinto",
+      "awayTeam": "Serghei Spivac",
+      "homeScore": "L",
+      "awayScore": "L"
+    },
+    {
+      "league": "UFC Fight Night: Adesanya vs Magomedov",
+      "status": "Not Started",
+      "startTime": "2026-12-05T15:00:00+00:00",
+      "homeTeam": "Gabriel Santos",
+      "awayTeam": "Luke Riley",
+      "homeScore": "L",
+      "awayScore": "L"
+    },
+    {
+      "league": "UFC Fight Night: Adesanya vs Magomedov",
+      "status": "Not Started",
+      "startTime": "2026-12-05T15:00:00+00:00",
+      "homeTeam": "Elves Brener",
+      "awayTeam": "Mateusz Rebecki",
+      "homeScore": "L",
+      "awayScore": "L"
+    },
+    {
+      "league": "UFC Fight Night: Adesanya vs Magomedov",
+      "status": "Not Started",
+      "startTime": "2026-12-05T15:15:00+00:00",
+      "homeTeam": "Hecher Sosa",
+      "awayTeam": "Abdul Hussein",
+      "homeScore": "L",
+      "awayScore": "L"
+    },
+    {
+      "league": "UFC Fight Night: Adesanya vs Magomedov",
+      "status": "Not Started",
+      "startTime": "2026-12-05T15:30:00+00:00",
+      "homeTeam": "Matthieu Letho Duclos",
+      "awayTeam": "Modestino Rodrigues",
+      "homeScore": "L",
+      "awayScore": "L"
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-04T01:00:00.000Z",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Cleveland Cavaliers",
-      "homeScore": 104,
-      "awayScore": 116
+      "startTime": "2026-12-05T00:00:00.000Z",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Philadelphia 76ers",
+      "homeScore": 107,
+      "awayScore": 98
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-04T03:00:00.000Z",
-      "homeTeam": "Portland Trail Blazers",
-      "awayTeam": "Utah Jazz",
-      "homeScore": 118,
-      "awayScore": 109
+      "startTime": "2026-12-05T02:30:00.000Z",
+      "homeTeam": "Dallas Mavericks",
+      "awayTeam": "San Antonio Spurs",
+      "homeScore": 122,
+      "awayScore": 129
     }
   ]
 }
