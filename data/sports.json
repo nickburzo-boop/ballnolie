@@ -1,86 +1,59 @@
 {
-  "updatedAt": "2026-12-06T21:42:44.362Z",
+  "updatedAt": "2026-12-07T03:11:26.178Z",
   "games": [
     {
-      "league": "UFC Fight Night: Adesanya vs Magomedov",
-      "status": "Not Started",
-      "startTime": "2026-12-05T07:00:00+00:00",
-      "homeTeam": "JunYong Park",
-      "awayTeam": "Marco Tulio",
-      "homeScore": "L",
-      "awayScore": "L"
-    },
-    {
-      "league": "UFC Fight Night: Adesanya vs Magomedov",
-      "status": "Not Started",
-      "startTime": "2026-12-05T10:00:00+00:00",
-      "homeTeam": "Yaroslav Amosov",
-      "awayTeam": "Ian Machado Garry",
-      "homeScore": "L",
-      "awayScore": "L"
-    },
-    {
-      "league": "UFC Fight Night: Adesanya vs Magomedov",
-      "status": "Not Started",
-      "startTime": "2026-12-05T10:00:00+00:00",
-      "homeTeam": "Mario Pinto",
-      "awayTeam": "Serghei Spivac",
-      "homeScore": "L",
-      "awayScore": "L"
-    },
-    {
-      "league": "UFC Fight Night: Adesanya vs Magomedov",
-      "status": "Not Started",
-      "startTime": "2026-12-05T15:00:00+00:00",
-      "homeTeam": "Gabriel Santos",
-      "awayTeam": "Luke Riley",
-      "homeScore": "L",
-      "awayScore": "L"
-    },
-    {
-      "league": "UFC Fight Night: Adesanya vs Magomedov",
-      "status": "Not Started",
-      "startTime": "2026-12-05T15:00:00+00:00",
-      "homeTeam": "Elves Brener",
-      "awayTeam": "Mateusz Rebecki",
-      "homeScore": "L",
-      "awayScore": "L"
-    },
-    {
-      "league": "UFC Fight Night: Adesanya vs Magomedov",
-      "status": "Not Started",
-      "startTime": "2026-12-05T15:15:00+00:00",
-      "homeTeam": "Hecher Sosa",
-      "awayTeam": "Abdul Hussein",
-      "homeScore": "L",
-      "awayScore": "L"
-    },
-    {
-      "league": "UFC Fight Night: Adesanya vs Magomedov",
-      "status": "Not Started",
-      "startTime": "2026-12-05T15:30:00+00:00",
-      "homeTeam": "Matthieu Letho Duclos",
-      "awayTeam": "Modestino Rodrigues",
-      "homeScore": "L",
-      "awayScore": "L"
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-06T00:30:00.000Z",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "Boston Celtics",
+      "homeScore": 103,
+      "awayScore": 117
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-05T00:00:00.000Z",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Philadelphia 76ers",
-      "homeScore": 107,
-      "awayScore": 98
+      "startTime": "2026-12-06T03:00:00.000Z",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Memphis Grizzlies",
+      "homeScore": 88,
+      "awayScore": 102
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-05T02:30:00.000Z",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "San Antonio Spurs",
-      "homeScore": 122,
-      "awayScore": 129
+      "startTime": "2026-12-06T20:30:00.000Z",
+      "homeTeam": "Houston Rockets",
+      "awayTeam": "Phoenix Suns",
+      "homeScore": 121,
+      "awayScore": 110
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-06T22:00:00.000Z",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "Milwaukee Bucks",
+      "homeScore": 136,
+      "awayScore": 109
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-06T23:00:00.000Z",
+      "homeTeam": "Cleveland Cavaliers",
+      "awayTeam": "Orlando Magic",
+      "homeScore": 105,
+      "awayScore": 118
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-06T23:00:00.000Z",
+      "homeTeam": "New York Knicks",
+      "awayTeam": "Washington Wizards",
+      "homeScore": 112,
+      "awayScore": 115
     }
   ]
 }
