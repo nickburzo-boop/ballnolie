@@ -1,32 +1,41 @@
 {
-  "updatedAt": "2026-12-08T15:19:09.096Z",
+  "updatedAt": "2026-12-09T01:25:18.097Z",
   "games": [
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-07T00:00:00.000Z",
-      "homeTeam": "Minnesota Timberwolves",
-      "awayTeam": "LA Clippers",
-      "homeScore": 105,
-      "awayScore": 104
+      "startTime": "2026-12-08T00:00:00.000Z",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "Miami Heat",
+      "homeScore": 138,
+      "awayScore": 110
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-07T00:00:00.000Z",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Los Angeles Lakers",
-      "homeScore": 113,
-      "awayScore": 117
+      "startTime": "2026-12-08T00:30:00.000Z",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Charlotte Hornets",
+      "homeScore": 117,
+      "awayScore": 111
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-07T02:00:00.000Z",
-      "homeTeam": "Denver Nuggets",
-      "awayTeam": "Sacramento Kings",
-      "homeScore": 115,
-      "awayScore": 102
+      "startTime": "2026-12-08T01:00:00.000Z",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Brooklyn Nets",
+      "homeScore": 91,
+      "awayScore": 118
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-08T01:00:00.000Z",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Golden State Warriors",
+      "homeScore": 119,
+      "awayScore": 120
     }
   ]
 }
