@@ -1,23 +1,4 @@
 {
-  "updatedAt": "2026-12-10T20:04:02.573Z",
-  "games": [
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-09T00:00:00.000Z",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Boston Celtics",
-      "homeScore": 97,
-      "awayScore": 111
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-09T02:30:00.000Z",
-      "homeTeam": "Memphis Grizzlies",
-      "awayTeam": "San Antonio Spurs",
-      "homeScore": 91,
-      "awayScore": 109
-    }
-  ]
+  "updatedAt": "2026-12-11T10:33:14.158Z",
+  "games": []
 }
