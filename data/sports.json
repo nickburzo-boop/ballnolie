@@ -1,4 +1,68 @@
 {
-  "updatedAt": "2026-12-11T10:33:14.158Z",
-  "games": []
+  "updatedAt": "2026-12-12T04:01:13.863Z",
+  "games": [
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-11T00:00:00.000Z",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "New York Knicks",
+      "homeScore": 103,
+      "awayScore": 114
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-11T00:00:00.000Z",
+      "homeTeam": "Orlando Magic",
+      "awayTeam": "Chicago Bulls",
+      "homeScore": 101,
+      "awayScore": 106
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-11T00:00:00.000Z",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Indiana Pacers",
+      "homeScore": 106,
+      "awayScore": 105
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-11T00:30:00.000Z",
+      "homeTeam": "Brooklyn Nets",
+      "awayTeam": "New Orleans Pelicans",
+      "homeScore": 121,
+      "awayScore": 116
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-11T00:30:00.000Z",
+      "homeTeam": "Miami Heat",
+      "awayTeam": "Cleveland Cavaliers",
+      "homeScore": 139,
+      "awayScore": 89
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-11T01:00:00.000Z",
+      "homeTeam": "Milwaukee Bucks",
+      "awayTeam": "Toronto Raptors",
+      "homeScore": 119,
+      "awayScore": 130
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-11T02:00:00.000Z",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Oklahoma City Thunder",
+      "homeScore": 104,
+      "awayScore": 123
+    }
+  ]
 }
