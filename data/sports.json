@@ -1,68 +1,23 @@
 {
-  "updatedAt": "2026-12-16T23:23:20.339Z",
+  "updatedAt": "2026-12-17T03:27:07.299Z",
   "games": [
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-15T00:00:00.000Z",
-      "homeTeam": "Charlotte Hornets",
-      "awayTeam": "Toronto Raptors",
-      "homeScore": 110,
-      "awayScore": 99
+      "startTime": "2026-12-16T01:00:00.000Z",
+      "homeTeam": "Cleveland Cavaliers",
+      "awayTeam": "San Antonio Spurs",
+      "homeScore": 113,
+      "awayScore": 117
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-15T00:00:00.000Z",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "Brooklyn Nets",
-      "homeScore": 106,
-      "awayScore": 108
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-15T00:00:00.000Z",
-      "homeTeam": "Orlando Magic",
-      "awayTeam": "Philadelphia 76ers",
-      "homeScore": 133,
-      "awayScore": 101
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-15T00:30:00.000Z",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Washington Wizards",
-      "homeScore": 134,
-      "awayScore": 103
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-15T01:00:00.000Z",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Miami Heat",
-      "homeScore": 120,
-      "awayScore": 125
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-15T01:00:00.000Z",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Milwaukee Bucks",
-      "homeScore": 119,
-      "awayScore": 104
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-15T01:00:00.000Z",
-      "homeTeam": "Memphis Grizzlies",
-      "awayTeam": "Golden State Warriors",
-      "homeScore": 135,
-      "awayScore": 129
+      "startTime": "2026-12-16T04:00:00.000Z",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Denver Nuggets",
+      "homeScore": 111,
+      "awayScore": 120
     }
   ]
 }
