@@ -1,23 +1,68 @@
 {
-  "updatedAt": "2026-12-17T21:01:06.831Z",
+  "updatedAt": "2026-12-18T00:55:26.461Z",
   "games": [
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-16T01:00:00.000Z",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "San Antonio Spurs",
-      "homeScore": 113,
-      "awayScore": 117
+      "startTime": "2026-12-17T00:00:00.000Z",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Washington Wizards",
+      "homeScore": 119,
+      "awayScore": 114
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-16T04:00:00.000Z",
-      "homeTeam": "Portland Trail Blazers",
-      "awayTeam": "Denver Nuggets",
-      "homeScore": 111,
+      "startTime": "2026-12-17T00:00:00.000Z",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "LA Clippers",
+      "homeScore": 109,
+      "awayScore": 86
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-17T00:00:00.000Z",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "Phoenix Suns",
+      "homeScore": 108,
       "awayScore": 120
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-17T00:00:00.000Z",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "Golden State Warriors",
+      "homeScore": 129,
+      "awayScore": 106
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-17T00:00:00.000Z",
+      "homeTeam": "Orlando Magic",
+      "awayTeam": "Cleveland Cavaliers",
+      "homeScore": 112,
+      "awayScore": 130
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-17T00:30:00.000Z",
+      "homeTeam": "Brooklyn Nets",
+      "awayTeam": "Dallas Mavericks",
+      "homeScore": 118,
+      "awayScore": 124
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-17T00:30:00.000Z",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "San Antonio Spurs",
+      "homeScore": 93,
+      "awayScore": 106
     }
   ]
 }
