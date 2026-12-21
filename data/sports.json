@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:18:06.699Z",
+  "updatedAt": "2026-12-21T06:05:57.438Z",
   "games": [
     {
       "league": "NBA",
@@ -57,12 +57,12 @@
     },
     {
       "league": "NBA",
-      "status": "In Play",
+      "status": "Finished",
       "startTime": "2026-12-20T23:00:00.000Z",
       "homeTeam": "Cleveland Cavaliers",
       "awayTeam": "Utah Jazz",
-      "homeScore": 65,
-      "awayScore": 62
+      "homeScore": 119,
+      "awayScore": 115
     }
   ]
 }
