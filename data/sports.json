@@ -1,32 +1,68 @@
 {
-  "updatedAt": "2026-12-24T22:38:55.034Z",
+  "updatedAt": "2026-12-25T02:57:01.574Z",
   "games": [
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-23T00:00:00.000Z",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "Toronto Raptors",
-      "homeScore": 109,
+      "startTime": "2026-12-24T00:00:00.000Z",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Detroit Pistons",
+      "homeScore": 129,
       "awayScore": 102
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-23T01:00:00.000Z",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Detroit Pistons",
-      "homeScore": 117,
-      "awayScore": 127
+      "startTime": "2026-12-24T00:00:00.000Z",
+      "homeTeam": "Orlando Magic",
+      "awayTeam": "Charlotte Hornets",
+      "homeScore": 114,
+      "awayScore": 129
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-23T03:30:00.000Z",
-      "homeTeam": "Golden State Warriors",
-      "awayTeam": "Dallas Mavericks",
-      "homeScore": 118,
-      "awayScore": 128
+      "startTime": "2026-12-24T00:00:00.000Z",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Cleveland Cavaliers",
+      "homeScore": 112,
+      "awayScore": 125
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-24T00:30:00.000Z",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Portland Trail Blazers",
+      "homeScore": 107,
+      "awayScore": 104
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-24T00:30:00.000Z",
+      "homeTeam": "Brooklyn Nets",
+      "awayTeam": "San Antonio Spurs",
+      "homeScore": 90,
+      "awayScore": 94
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-24T00:30:00.000Z",
+      "homeTeam": "Miami Heat",
+      "awayTeam": "Chicago Bulls",
+      "homeScore": 110,
+      "awayScore": 143
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-24T00:30:00.000Z",
+      "homeTeam": "New York Knicks",
+      "awayTeam": "Utah Jazz",
+      "homeScore": 114,
+      "awayScore": 127
     }
   ]
 }
