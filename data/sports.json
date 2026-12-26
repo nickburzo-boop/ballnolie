@@ -1,68 +1,32 @@
 {
-  "updatedAt": "2026-12-25T22:06:02.373Z",
+  "updatedAt": "2026-12-26T02:33:01.034Z",
   "games": [
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-24T00:00:00.000Z",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Detroit Pistons",
-      "homeScore": 129,
-      "awayScore": 102
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-24T00:00:00.000Z",
-      "homeTeam": "Orlando Magic",
-      "awayTeam": "Charlotte Hornets",
-      "homeScore": 114,
-      "awayScore": 129
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-24T00:00:00.000Z",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "Cleveland Cavaliers",
-      "homeScore": 112,
-      "awayScore": 125
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-24T00:30:00.000Z",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Portland Trail Blazers",
-      "homeScore": 107,
-      "awayScore": 104
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-24T00:30:00.000Z",
-      "homeTeam": "Brooklyn Nets",
-      "awayTeam": "San Antonio Spurs",
-      "homeScore": 90,
-      "awayScore": 94
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-24T00:30:00.000Z",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "Chicago Bulls",
-      "homeScore": 110,
-      "awayScore": 143
-    },
-    {
-      "league": "NBA",
-      "status": "Finished",
-      "startTime": "2026-12-24T00:30:00.000Z",
+      "startTime": "2026-12-25T17:00:00.000Z",
       "homeTeam": "New York Knicks",
-      "awayTeam": "Utah Jazz",
-      "homeScore": 114,
-      "awayScore": 127
+      "awayTeam": "San Antonio Spurs",
+      "homeScore": 91,
+      "awayScore": 93
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-25T19:30:00.000Z",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Miami Heat",
+      "homeScore": 131,
+      "awayScore": 85
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-25T22:00:00.000Z",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Philadelphia 76ers",
+      "homeScore": 104,
+      "awayScore": 126
     }
   ]
 }
