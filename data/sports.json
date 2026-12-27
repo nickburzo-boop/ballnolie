@@ -1,32 +1,59 @@
 {
-  "updatedAt": "2026-12-26T23:55:15.858Z",
+  "updatedAt": "2026-12-27T05:14:09.254Z",
   "games": [
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-25T17:00:00.000Z",
-      "homeTeam": "New York Knicks",
-      "awayTeam": "San Antonio Spurs",
-      "homeScore": 91,
-      "awayScore": 93
+      "startTime": "2026-12-26T01:00:00.000Z",
+      "homeTeam": "Minnesota Timberwolves",
+      "awayTeam": "Oklahoma City Thunder",
+      "homeScore": 107,
+      "awayScore": 114
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-25T19:30:00.000Z",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Miami Heat",
-      "homeScore": 131,
-      "awayScore": 85
+      "startTime": "2026-12-26T03:30:00.000Z",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Denver Nuggets",
+      "homeScore": 108,
+      "awayScore": 116
     },
     {
       "league": "NBA",
       "status": "Finished",
-      "startTime": "2026-12-25T22:00:00.000Z",
-      "homeTeam": "Los Angeles Lakers",
-      "awayTeam": "Philadelphia 76ers",
-      "homeScore": 104,
-      "awayScore": 126
+      "startTime": "2026-12-26T18:00:00.000Z",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Portland Trail Blazers",
+      "homeScore": 123,
+      "awayScore": 113
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-26T20:30:00.000Z",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Charlotte Hornets",
+      "homeScore": 107,
+      "awayScore": 111
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-26T22:00:00.000Z",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "Indiana Pacers",
+      "homeScore": 114,
+      "awayScore": 118
+    },
+    {
+      "league": "NBA",
+      "status": "Finished",
+      "startTime": "2026-12-26T23:00:00.000Z",
+      "homeTeam": "Brooklyn Nets",
+      "awayTeam": "New Orleans Pelicans",
+      "homeScore": 113,
+      "awayScore": 110
     }
   ]
 }
