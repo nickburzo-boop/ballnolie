@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-29T03:55:32.303Z",
+  "updatedAt": "2026-12-29T12:13:30.015Z",
   "assets": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "priceUsd": 49088.892817941094,
-      "change24h": 1.121509130604
+      "priceUsd": 48305.84410696994,
+      "change24h": 0.31248495068
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "priceUsd": 1581.561340952725,
-      "change24h": 1.165104548358
+      "priceUsd": 1548.5201390189297,
+      "change24h": 1.104192256036
     },
     {
       "name": "Tether USDt",
       "symbol": "USDT",
-      "priceUsd": 0.998837189012881,
-      "change24h": -0.028822539763
+      "priceUsd": 0.9989421360783637,
+      "change24h": -0.007771013608
     },
     {
       "name": "USDC",
       "symbol": "USDC",
-      "priceUsd": 0.9998452580660223,
-      "change24h": 0.002907024685
+      "priceUsd": 0.9998290509786868,
+      "change24h": 0.008794280875
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "priceUsd": 463.41529122989937,
-      "change24h": 0.590747072101
+      "priceUsd": 459.0448130887802,
+      "change24h": 1.01130019725
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "priceUsd": 0.7717557056677752,
-      "change24h": -1.322057037586
+      "priceUsd": 0.753190988479271,
+      "change24h": -1.536550086025
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "priceUsd": 60.18314245314371,
-      "change24h": 1.408028854596
+      "priceUsd": 59.45969768878827,
+      "change24h": 1.618720102046
     },
     {
       "name": "TRON",
       "symbol": "TRX",
-      "priceUsd": 0.28447387173186856,
-      "change24h": -0.504108696533
+      "priceUsd": 0.2864382300401725,
+      "change24h": 0.911797655338
     }
   ]
 }
